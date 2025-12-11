@@ -1,0 +1,191 @@
+/* ===========================
+   GLOBAL FUTURISTIC THEME
+   =========================== */
+
+.vault-item-row {
+  border: 1px solid rgba(0, 200, 255, 0.25);
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 16px;
+
+  box-shadow:
+    0 0 12px rgba(0, 170, 255, 0.15),
+    inset 0 0 18px rgba(0, 150, 255, 0.08);
+
+  backdrop-filter: blur(12px);
+
+  transition: 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle glowing border animation */
+.vault-item-row:hover {
+  border-color: rgba(0, 240, 255, 0.45);
+  box-shadow:
+    0 0 25px rgba(0, 200, 255, 0.3),
+    inset 0 0 22px rgba(0, 180, 255, 0.15);
+}
+
+
+/* ========== Holographic grid line ========== */
+.vault-item-row::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -40%;
+  width: 180%;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 200, 255, 0.6),
+    transparent
+  );
+
+  animation: scanline 4s linear infinite;
+}
+
+@keyframes scanline {
+  0% { transform: translateX(-40%); }
+  100% { transform: translateX(40%); }
+}
+
+
+/* ===========================
+   TEXT STYLING
+   =========================== */
+
+.item-info strong {
+  font-size: 1.9em;
+  color: #c8e9ff;
+  margin-left: .4rem;
+  text-shadow: 0 0 6px rgba(0, 200, 255, 0.6);
+}
+
+.item-info div,
+.item-url,
+.item-notes {
+  color: #8fb8d9;
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+/* revealed password */
+.item-password {
+  margin-top: 8px;
+  font-family: "Fira Code", monospace;
+  color: #00eaff;
+  padding: 8px 1px;
+  background: none;
+  border-radius: 8px;
+  text-shadow: 0 0 6px rgba(0, 255, 255, 0.45);
+}
+
+
+.item-header {
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+/* ===========================
+   BUTTONS (Futuristic)
+   =========================== */
+   .item-buttons{
+    display: flex;
+    width: 50%;
+    justify-content: space-evenly;
+    margin-right: 12px;
+   }  
+   .item-info{
+    width: 50%;
+    justify-content:center;
+    display: flex;
+    flex-direction: column;
+   
+    color: #cdeeff;}
+
+
+input{width: 98%;
+  padding: 10px 14px;
+  border-radius: 10px;
+ background: rgba(15, 106, 148, 0.295);
+ margin: .2rem 0;
+ color: white;
+  border: 1px solid rgba(0, 150, 255, 0.35);  transition: 0.2s ease;
+}
+.item-buttons button {
+  background: rgba(0, 77, 100, 0.466);
+  border: 1px solid rgba(0, 150, 255, 0.35);
+  color: #cdeaff;
+  max-width:120px;
+margin-right: .4rem;
+  padding: 8px 14px;
+  margin-left:auto;
+
+  border-radius: 10px;
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  transition: 0.25s ease;
+
+  box-shadow:
+    0 0 8px rgba(0, 150, 255, 0.15),
+    inset 0 0 10px rgba(0, 150, 255, 0.08);
+}
+
+/* Hover glow */
+.item-buttons button:hover {
+  background: rgb(21, 0, 70);
+  border-color: #00eaff;
+  color: white;
+
+  box-shadow:
+    0 0 12px rgba(0, 220, 255, 0.5),
+    inset 0 0 14px rgba(0, 200, 255, 0.2);
+
+  transform: translateY(-2px);
+}
+
+.item-buttons button:active {
+  transform: scale(0.95);
+}
+
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+
+/* On medium screens, stack items vertically */
+@media (max-width: 750px) {
+  .vault-item-row {
+    padding: 16px;
+  }
+
+  .item-buttons {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .item-buttons button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* On very small screens */
+@media (max-width: 480px) {
+  .item-info strong {
+    font-size: 1rem;
+  }
+
+  .item-password {
+    font-size: 0.85rem;
+  }
+}
+

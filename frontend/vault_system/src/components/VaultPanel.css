@@ -1,0 +1,69 @@
+/* VaultPanel.css */
+/* Full-screen Sci-Fi HUD background */
+body {
+  margin: 0;
+  background: radial-gradient(
+      circle at 30% 20%,
+      rgba(0, 120, 255, 0.12),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 70%,
+      rgba(0, 180, 255, 0.10),
+      transparent 50%
+    ),
+    linear-gradient(to bottom, #030712, #050a17, #03080f);
+  background-color: #04060d;
+
+  color: #dce9ff;
+  font-family: "Inter", sans-serif;
+  background-attachment: fixed;
+}
+
+/* Optional: subtle grid overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+
+  background-image: 
+    linear-gradient(rgba(0, 180, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 180, 255, 0.06) 1px, transparent 1px);
+  background-size: 70px 70px;
+
+  opacity: 0.12;
+}
+
+.vault-panel {
+  /* max-width: 600px; */
+  margin: 20px auto;
+  margin-top: 60px;
+  z-index: -1;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Inter", sans-serif;
+}
+
+.vault-panel input.search-input {
+  width: 98%;
+ 
+
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 2.6px solid #00eeff;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border 0.2s;
+  &:hover{
+      border:2px solid rgb(0, 160, 189);
+      cursor: pointer;
+
+  }
+}
+
+.vault-panel input.search-input:focus {
+  border-color: #007281;
+  outline: none;
+}

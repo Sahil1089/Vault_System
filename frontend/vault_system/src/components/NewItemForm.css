@@ -1,0 +1,13 @@
+button{
+  transition: 0.25s ease;
+  background: rgba(0, 143, 187, 0.884);
+  border: 1px solid rgba(0, 150, 255, 0.35);
+  color: #cdeaff; 
+  width: 90%;
+  
+  padding: 10px 0px;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(118, 183, 226, 0.877);
+}

@@ -1,0 +1,129 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 0.5px;
+}
+/* Shared neon input */
+.hud-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 150, 255, 0.25);
+  background: rgba(0, 40, 70, 0.4);
+  color: #e2f3ff;
+  transition: 0.25s;
+}
+.hud-input:focus {
+  outline: none;
+  border-color: #00caff;
+  box-shadow: 0 0 10px rgba(0, 200, 255, 0.3);
+}
+
+/* Shared neon button */
+.hud-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 150, 255, 0.35);
+  background: rgba(0, 70, 100, 0.45);
+  color: #dceaff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+.hud-btn:hover {
+  border-color: #00eaff;
+  color: white;
+  box-shadow: 0 0 14px rgba(0, 220, 255, 0.5);
+  transform: translateY(-2px);
+}
+.hud-btn:active {
+  transform: scale(0.95);
+}
+
+/* Shared glass neon card */
+.hud-card {
+  background: rgba(10, 18, 34, 0.55);
+  border: 1px solid rgba(0, 200, 255, 0.18);
+  border-radius: 14px;
+  padding: 18px;
+  backdrop-filter: blur(12px);
+  box-shadow:
+    0 0 20px rgba(0, 180, 255, 0.12),
+    inset 0 0 18px rgba(0, 150, 255, 0.08);
+}
+
+
+/* logout */
+
+.logout-btn {
+  background: rgba(0, 183, 255, 0.15);
+  border: 1px solid rgba(60, 177, 255, 0.4);
+  color: #6bdcff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-size: 0.9rem;
+  max-width: 140px;
+  margin-left: auto;
+  margin-right: 16px;
+ 
+}
+
+.logout-btn:hover {
+  background: rgba(255, 0, 70, 0.28);
+  border-color: #ff7993;
+  color: white;
+  box-shadow: 0 0 14px rgba(255, 60, 90, 0.45);
+  transform: translateY(-2px);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+
+
+.nav{
+    display: flex;
+    width: 100%;
+    z-index: 10;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+font-size: 1.1em;
+  color: #e2f7ff;
+  background-color: black;
+  
+  text-shadow: 1px 1px 6px rgba(0, 200, 255, 0.6);
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 60px;
+  border-bottom: 1px solid rgba(0, 142, 182, 0.473);
+  
+}
+.welcome{
+  margin-top:4rem;
+}
+
+/* profile */
+.profile-toggle-btn{
+  background:none;
+  width: fit-content;
+  box-shadow: none;
+  border: none;
+  color: #0ac2e2;
+  cursor: pointer;
+  margin: 0 14px;
+  z-index: 12;
+  transition: 0.25s ease;
+  &:hover{
+    color: white;
+    transform: translateY(-2px);
+  }
+}

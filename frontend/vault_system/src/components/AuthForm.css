@@ -1,0 +1,93 @@
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.auth-card {
+  width:80%;
+  background: linear-gradient(135deg, #005177, #210c3d);
+  padding: 30px 25px;
+  border-radius: 14px;
+  color: white;
+  text-align: center;
+  margin:1rem 1rem;
+  margin-right: auto ;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.tabs {
+  display: flex;
+  background: rgba(255,255,255,0.15);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 10px 0 18px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  font-weight: 600;
+  border: none;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.tabs .active {
+  background: rgba(255,255,255,0.3);
+}
+
+.toggle-text {
+  margin-top: 12px;
+  font-size: 0.85rem;
+}
+
+.toggle-text span {
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+}
+/* ---------- Input Styling ---------- */
+
+.auth-card input {
+  width: 90%;
+  margin: 8px 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  background: rgba(255,255,255,0.9);
+  color: #333;
+  transition: 0.2s ease;
+}
+
+.auth-card input:focus {
+  background: #fff;
+  box-shadow: 0 0 0 2px #8c52ff;
+}
+
+.auth-card button[type="submit"] {
+  width: 90%;
+  margin-top: 12px;
+  padding: 12px;
+  background: linear-gradient(135deg, #8f013c, #230364);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.auth-card button[type="submit"]:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.auth-card input::placeholder {
+  color: #777;
+}
+

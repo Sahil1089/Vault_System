@@ -1,0 +1,33 @@
+.myvault-container {
+  padding: 20px;
+  transition: margin-left 0.35s ease;
+  margin-top: 2.8rem;
+}
+
+.myvault-title {
+  font-size: 1.6rem;
+  color: #cbeaff;
+  text-shadow: 0 0 10px rgba(0, 200, 255, 0.5);
+  margin-bottom: 20px;
+}
+
+.vault-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.loading, .no-items {
+  color: #90b7d9;
+  font-size: 1rem;
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .myvault-container {
+    margin-left: 0;
+    padding: 16px;
+  }
+}
